@@ -163,20 +163,5 @@ test('submissão completa da prova', async ({ browser }) => {
     await page.getByRole('button', {
         name: 'Enviar', exact: true}).click();
 
-
-
-    
-
-
-
-
-
-
-
-
-  
-
-  // Confirmar envio
-  // Remover o comentário quando terminar de escrever o código
-  // await expect(page.getByRole('heading', { name: 'Prova enviada!' })).toBeVisible();
+   await expect(page.getByRole('heading', { name: 'Prova enviada!' })).toBeVisible();
 });
